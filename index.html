@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Actividades 4 a 7</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.5; }
+  h2 { color: #2c3e50; border-bottom: 2px solid #2c3e50; padding-bottom: 4px; margin-top: 40px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+  th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+  thead { background-color: #2c3e50; color: white; }
+  tbody tr:nth-child(odd) { background-color: #f2f2f2; }
+  form label { display: block; margin-bottom: 10px; }
+  input, select, textarea { padding: 4px; margin-top: 2px; }
+</style>
+</head>
+<body>
+
+<!-- ACTIVIDAD 4 -->
+<h2>4. Párrafo sobre mi especialidad</h2>
+<p>Mi especialidad es <strong>Desarrollo Web</strong>, un área que combina diseño, programación y lógica para crear sitios funcionales. <em>¿Qué hace que un sitio web sea de calidad?</em> Principalmente depende de tres factores: que sea rápido, accesible y fácil de usar.</p>
+
+<ul>
+  <li>Maquetación con HTML y CSS</li>
+  <li>Programación con JavaScript</li>
+  <li>Diseño responsivo</li>
+</ul>
+
+<ol>
+  <li>Planificar la estructura del sitio</li>
+  <li>Maquetar con HTML</li>
+  <li>Dar estilo con CSS</li>
+  <li>Agregar interactividad con JavaScript</li>
+</ol>
+
+<!-- ACTIVIDAD 5 -->
+<h2>5. Errores corregidos</h2>
+<p>Código original con 4 errores, ya corregido:</p>
+<pre>
+&lt;h1&gt;Bienvenidos&lt;/h1&gt;
+
+&lt;p style="color: #ff0000;"&gt;Texto&lt;/p&gt;
+
+&lt;style&gt;
+  h2 { font-size: 20px; }
+  p { color: blue; }
+&lt;/style&gt;
+</pre>
+<p>Errores encontrados: etiqueta de cierre mal escrita (<code>&lt;h1&gt;</code> en vez de <code>&lt;/h1&gt;</code>), código de color hexadecimal incompleto (<code>#ff00</code>), falta de unidad en <code>font-size</code> (<code>20</code> sin <code>px</code>) y propiedad CSS mal escrita (<code>colour</code> en vez de <code>color</code>).</p>
+
+<!-- ACTIVIDAD 6 -->
+<h2>6. Formulario de inscripción</h2>
+<form action="#" method="post">
+  <label>Nombre completo:
+    <input type="text" name="nombre" required>
+  </label>
+
+  <label>Edad:
+    <input type="number" name="edad" min="1" max="99">
+  </label>
+
+  <label>Email:
+    <input type="email" name="email" required>
+  </label>
+
+  <label>Fecha de nacimiento:
+    <input type="date" name="nacimiento">
+  </label>
+
+  <label>Actividad:
+    <select name="actividad">
+      <option value="futbol">Fútbol</option>
+      <option value="arte">Arte</option>
+      <option value="informatica">Informática</option>
+    </select>
+  </label>
+
+  <label>Comentarios:
+    <textarea name="comentarios" rows="3"></textarea>
+  </label>
+
+  <input type="submit" value="Enviar">
+</form>
+
+<!-- ACTIVIDAD 7 -->
+<h2>7. Horario escolar</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Hora</th>
+      <th>Lunes</th>
+      <th>Martes</th>
+      <th>Miércoles</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>8:00</td>
+      <td rowspan="2">Matemática</td>
+      <td>Lengua</td>
+      <td>Programación</td>
+    </tr>
+    <tr>
+      <td>9:00</td>
+      <td>Historia</td>
+      <td>Programación</td>
+    </tr>
+    <tr>
+      <td colspan="4">RECREO</td>
+    </tr>
+    <tr>
+      <td>10:15</td>
+      <td>Inglés</td>
+      <td>Biología</td>
+      <td>Educación Física</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
